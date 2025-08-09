@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Random Quote Generator</string>
+    <string name="daily_inspiration">Daily Inspiration</string>
+    <string name="new_quote">New Quote</string>
+    <string name="loading_quote">Loading inspiration...</string>
+    <string name="tap_for_inspiration">Tap the button above for fresh inspiration</string>
+</resources>
